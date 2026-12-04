@@ -1,0 +1,12 @@
+schema_version = "1.0.0"
+id = "bruteforce_blender"
+version = "0.4.0"
+name = "Brute Force Asset Importer"
+tagline = "Import Brute Force models, textures, animations and maps"
+maintainer = "Brute Force Blender addon contributors"
+type = "add-on"
+tags = ["Import-Export"]
+blender_version_min = "5.2.0"
+license = ["SPDX:MIT"]
+copyright = ["2026 Brute Force recompilation contributors"]
+permissions = { files = "Read disc images, bundles and names files; save an asset index" }
